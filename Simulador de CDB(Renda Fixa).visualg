@@ -1,0 +1,24 @@
+algoritmo "Simulador de CDB(Renda Fixa)"
+
+var
+  valor: real
+  meses: inteiro
+  taxa: real
+
+inicio
+ 
+ escreval("Digite o valor do investimento: ")
+ leia(valor)
+
+ Escreval("Digite o prazo em meses: ")
+ leia(meses)
+
+ se (meses > 12) entao
+   taxa <- 0.12
+ senao
+   taxa <- 0.08
+ fimse
+ 
+ escreval("A taxa aplicada será de: ", taxa * 100, "% ao ano")
+  
+fimalgoritmo

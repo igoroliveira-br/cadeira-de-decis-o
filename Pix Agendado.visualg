@@ -1,0 +1,30 @@
+algoritmo "Validador de Pix Agendado"
+
+var
+
+ valor: real
+ saldo: real
+ cheque: real
+
+inicio
+
+ escreval("Digite o valor da transferência: ")
+ leia(valor)
+
+ escreval("Digite o saldo atual: ")
+ leia(saldo)
+
+ se (saldo >= valor) entao
+   escreval("Transação realizada!")
+   senao 
+   escreval ("Digite o valor do cheque especial: ")
+   leia(cheque)
+    se (saldo = cheque >= valor) entao
+     escreval ("Transação via Cheque Especial!")
+    senao 
+     escreval("Saldo insuficiente")  
+    
+    fimse
+  fimse
+
+fimalgoritmo

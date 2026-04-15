@@ -1,0 +1,24 @@
+algoritmo "Verificador de Dividendos"
+
+var
+ 
+ dy: real
+
+inicio
+
+ escreval("Digite o valor do Dividend Yield (DY): ")
+ leia(dy)
+
+  se (dy > 6) entao
+   escreval("Estratégia de Renda Passiva OK")
+   senao
+    se (Dy >= 4) e (dy <= 6) entao
+     escreval("Atenção: Rendimento Médio")
+     senao
+      se (dy < 4) entao
+       escreval("Rendimento Baixo")
+      fimse
+    fimse
+  fimse
+
+fimalgoritmo

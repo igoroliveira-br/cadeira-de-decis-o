@@ -1,0 +1,22 @@
+algoritmo "Filtro de Candidato"
+
+var
+
+ idade: inteiro
+ projetos: inteiro
+
+inicio
+
+ escreval("Digite sua idade: ")
+ leia(idade)
+
+ escreval("Digite quantos projetos: ")
+ leia(projetos)
+
+ se (idade > 18) e (projetos > 5) entao
+   escreval ("Aprovado para entrevista!")
+ senao
+   escreval("Não aprovado para entrevista!")
+ fimse
+
+fimalgoritmo

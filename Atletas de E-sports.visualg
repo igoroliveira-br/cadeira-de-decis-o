@@ -1,0 +1,29 @@
+algoritmo "Categorização de Atletas de E-sports"
+
+var
+ idade: inteiro
+
+inicio
+
+ escreval("Digite a sua idade: ")
+ leia(idade)
+
+ se (idade >= 12) e (idade <= 14)entao
+   escreval("Você pertence a categoria Mirim")
+   senao
+    se (idade >= 15) e (idade <= 17) entao
+      escreval("Você pertence a categoria Junior")
+     senao
+      se (idade >= 18) e (idade <= 25) entao
+       escreval("Você pertence a categoria Profissional")
+       senao
+        se (idade > 25) entao
+         escreval("Você pertence a categoria Master")
+         
+        fimse
+      fimse
+    fimse
+  fimse
+
+fimalgoritmo
+  

@@ -1,0 +1,19 @@
+algoritmo "Viagem para a Copa do Mundo 2026"
+
+var
+valor: real
+falta: real
+
+inicio
+
+ escreval("Digite o valor acumulado: ")
+ leia (valor)
+
+ se (valor >= 25000) entao
+   escreval("Partiu América do Norte!!")
+ senao
+   falta <- 25000 - valor
+   escreval("Faltam R$", falta:0:2, " para atingir a meta!!")
+ fimse
+
+fimalgoritmo

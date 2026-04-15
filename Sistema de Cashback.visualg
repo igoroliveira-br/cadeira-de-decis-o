@@ -1,0 +1,25 @@
+algoritmo "Sistema de Cashback Progressivo"
+
+var
+ 
+ valor: real
+ cashback: real
+
+inicio
+ 
+ escreval("Digite o valor da compra: ")
+ leia (valor)
+
+ se (valor > 500) entao
+   cashback <- valor * 0.10
+   senao
+    se (valor >= 200) e (valor <= 500) entao
+     cashback <- valor * 0.05
+     senao
+      cashback <- 0
+    fimse
+  fimse
+ 
+ escreval("Valor do cashback: R$ ", cashback:0:2)
+
+fimalgoritmo

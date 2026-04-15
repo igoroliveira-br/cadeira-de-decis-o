@@ -1,0 +1,31 @@
+algoritmo "Ranking de Streaming"
+
+var
+
+ Telas: inteiro
+
+inicio
+
+ escreval("Digite qunatas telas você pretende usar?")
+ leia(Telas)
+
+  se (telas = 1) entao
+   escreval("Sugerimos o Plano mobile")
+  
+   senao
+    se (telas = 2) entao
+     escreval("Sugerimos o Plano Padrão")
+
+     senao
+      se (telas = 4) entao
+       escreval ("Sugerimos o Plano Premium")
+
+      senao
+       escreval("Opção invalida")
+
+      fimse
+    fimse
+  fimse
+
+
+fimalgoritmo

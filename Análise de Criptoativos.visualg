@@ -1,0 +1,28 @@
+algoritmo "Análise de Criptoativos"
+
+var 
+
+ nome: caractere
+ variacao: real
+
+inicio
+ 
+ escreval("Digite o nome da criptomoeda: ")
+ leia(nome)
+
+ escreval("Digite a cariação percentual nas ultimas 24H: ")
+ leia(variacao)
+
+  se (variacao > 10) entao
+   escreval(nome, ": Alta relevante")
+
+   senao
+    se(variacao < -10) entao
+      escreval(nome, ": Correção Forte")
+
+    senao
+      escreval(nome, ": Estabilidade")
+    fimse
+  fimse
+
+fimalgoritmo
